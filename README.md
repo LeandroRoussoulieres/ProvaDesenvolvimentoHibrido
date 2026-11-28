@@ -6,8 +6,8 @@ A equipe saiu e o app nao roda mais.
 
 ## Aluno
 
-- Nome:
-- Matricula:
+- Nome: Leandro Roussoulieres Ribeiro
+- Matricula: 1250114110
 
 ## Como rodar
 
